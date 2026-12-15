@@ -1,18 +1,10 @@
 # Francisco Santos
 
-Senior Software Engineer at [RedLight Software](https://www.redlightsoftware.com), based in Portugal. I build backend systems and data/ML workflows — mostly with Ruby on Rails, Python and FastAPI — and I like my infrastructure self-hosted, scripted and observable.
+Software engineer at Redlight Software, in Portugal. These days I work mostly on Python backends and ML model workflows, from training to serving.
 
-## Featured projects
+Most of my work lives in private company repos. What's here is what I build for myself:
 
-- **[dotagents](https://github.com/FranciscoJRSantos/dotagents)** — Research-backed skills and subagents for AI-assisted software engineering workflows (OpenCode / Claude Code). Python, TypeScript, shell.
-- **[terraform-templates](https://github.com/FranciscoJRSantos/terraform-templates)** — Terraform and shell automation for provisioning web servers and object storage (Hetzner, Linode).
-- **[grafana-traefik-stack](https://github.com/FranciscoJRSantos/grafana-traefik-stack)** — Docker Compose monitoring stack: Grafana + Prometheus behind Traefik.
+- [dotagents](https://github.com/FranciscoJRSantos/dotagents): the skills and agents behind my agentic coding workflow. I wanted to tinker with it on a solid, research-backed basis.
+- [dotfiles](https://github.com/FranciscoJRSantos/dotfiles): my Fedora + Hyprland setup.
 
-## Stack
-
-Ruby · Rails · Python · FastAPI · PostgreSQL · Docker · Terraform / OpenTofu · AWS SageMaker · Polars · ONNX
-
-## Elsewhere
-
-- [LinkedIn](https://www.linkedin.com/in/francisco-santos-863432142/)
-- Email: [franciscojrsantos1997@gmail.com](mailto:franciscojrsantos1997@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/francisco-santos-863432142/)
